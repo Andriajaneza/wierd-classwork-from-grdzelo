@@ -15,3 +15,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Git & PR workflow rules
+
+- When you finish a task and are ready to upload/push, first stop and ask the user for permission. Do not push without confirmation.
+- Only when the user gives the command to create a PR request, create a pull request — on a feature branch, never directly against `main`.
+- Never push to the `main` branch under any circumstances.
